@@ -1,0 +1,22 @@
+{
+ "name":"Cep okuyucu",
+ "short_name":"Cep okuyucu",
+ "description":"PDF, EPUB ve TXT kitapları telefon ekranına göre yeniden dizen okuyucu",
+ "lang":"tr",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "orientation":"any",
+ "background_color":"#e9eaec",
+ "theme_color":"#ff4f00",
+ "icons":[
+  {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+  {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+  {"src":"icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ],
+ "share_target":{
+  "action":"./share","method":"POST","enctype":"multipart/form-data",
+  "params":{"files":[{"name":"file","accept":["application/pdf",".pdf","application/epub+zip",".epub","text/plain",".txt"]}]}
+ },
+ "file_handlers":[{"action":"./","accept":{"application/pdf":[".pdf"],"application/epub+zip":[".epub"],"text/plain":[".txt"]}}]
+}
